@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+<title>전문가픽 (@expertpick_kr) · 영상 속 검증템 번호별 바로가기</title>
+<meta name="description" content="피부과 전문의·현직 약사·전문가가 공개 추천한 검증템 번호별 최저가·성분 확인 링크" />
+<style>
+  :root {
+    --bg: #041210;
+    --card: #0a231f;
+    --border: #134e4a;
+    --mint: #34d399;
+    --mint2: #6ee7b7;
+    --gold: #f5d07b;
+    --txt: #ecfdf5;
+    --sub: #a7f3d0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(circle at top, #0c332c 0%, var(--bg) 52%);
+    color: var(--txt);
+    font-family: -apple-system, BlinkMacSystemFont, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+    min-height: 100vh;
+    padding: 24px 14px 48px;
+  }
+  .wrap { max-width: 480px; margin: 0 auto; }
+  .profile { text-align: center; margin-bottom: 18px; }
+  .avatar {
+    width: 92px; height: 92px; border-radius: 50%;
+    border: 3px solid var(--mint);
+    box-shadow: 0 0 24px rgba(52,211,153,0.28);
+    object-fit: cover;
+  }
+  h1 { margin: 10px 0 4px; font-size: 22px; font-weight: 900; color: #fff; }
+  .handle { color: var(--mint2); font-size: 13px; font-weight: 700; }
+  .bio { color: var(--sub); font-size: 13px; margin: 8px 0 12px; line-height: 1.5; }
+  .sns-row { display: flex; justify-content: center; gap: 8px; margin-bottom: 14px; }
+  .sns-btn {
+    text-decoration: none; font-size: 12px; font-weight: 800;
+    padding: 6px 12px; border-radius: 999px;
+    background: rgba(16,185,129,0.14); color: var(--mint2);
+    border: 1px solid rgba(52,211,153,0.4);
+  }
+  .notice {
+    background: rgba(6,36,31,0.85);
+    border: 1px solid rgba(52,211,153,0.35);
+    border-radius: 12px; padding: 10px 12px;
+    font-size: 11.5px; color: #d1fae5; line-height: 1.5;
+    margin-bottom: 14px; text-align: center;
+  }
+  .search-box {
+    display: flex; gap: 8px; margin-bottom: 14px;
+  }
+  .search-box input {
+    flex: 1; padding: 12px 14px; border-radius: 12px;
+    border: 1.5px solid var(--border); background: #071b18;
+    color: #fff; font-size: 14px; outline: none;
+  }
+  .search-box input:focus { border-color: var(--mint); }
+  .card {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; padding: 14px; margin-bottom: 12px;
+    transition: transform .12s ease, border-color .12s ease;
+  }
+  .card:hover { transform: translateY(-2px); border-color: var(--mint); }
+  .card-top { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .num {
+    background: var(--mint); color: #041d17; font-weight: 900;
+    font-size: 13px; padding: 3px 10px; border-radius: 8px;
+  }
+  .badge {
+    background: #ecfdf5; color: #064e3b; font-weight: 800;
+    font-size: 11px; padding: 2px 8px; border-radius: 6px;
+  }
+  .price {
+    margin-left: auto; font-size: 11px; font-weight: 800;
+    color: var(--gold); border: 1px solid rgba(245,208,123,0.45);
+    padding: 2px 8px; border-radius: 999px;
+  }
+  .pname { font-size: 16px; font-weight: 900; color: #fff; margin-bottom: 4px; }
+  .pdesc { font-size: 12.5px; color: var(--sub); line-height: 1.45; margin-bottom: 10px; }
+  .cta {
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    background: linear-gradient(90deg, #10b981, #34d399);
+    color: #031a15; font-weight: 900; font-size: 13.5px;
+    padding: 10px; border-radius: 10px;
+  }
+  .foot {
+    margin-top: 24px; text-align: center;
+    font-size: 11px; color: #6ee7b7; opacity: 0.85; line-height: 1.65;
+  }
+  .foot a { color: var(--gold); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="profile">
+    <img class="avatar" src="avatar.png" alt="전문가픽" />
+    <h1>전문가픽</h1>
+    <div class="handle">@expertpick_kr · 성분과 근거로 고른 검증템</div>
+    <div class="bio">피부과 전문의 · 현직 약사 · 전문가 추천템<br/>영상 속 [번호]를 누르면 최저가·성분 정보로 바로 이동합니다 🌿</div>
+    <div class="sns-row">
+      <a class="sns-btn" href="https://www.youtube.com/@expertpick_kr/shorts" target="_blank">▶ YouTube 쇼츠</a>
+      <a class="sns-btn" href="https://www.instagram.com/expertpick_kr/" target="_blank">📸 Instagram</a>
+      <a class="sns-btn" href="https://youtu.be/sTPaz_ns40Y" target="_blank">🎬 번호별 쇼룸</a>
+    </div>
+  </div>
+
+  <div class="notice">
+    📢 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.<br/>
+    ⚕️ 소개 내용은 일반 참고용 정보이며 의학적 진단·치료를 대신하지 않습니다.
+  </div>
+
+  <div class="search-box">
+    <input id="q" type="text" placeholder="🔍 영상 속 번호(예: 3) 또는 제품명 검색..." oninput="render()" />
+  </div>
+
+  <div id="list"></div>
+
+  <div class="foot">
+    원출처 존중 · CC-BY 공식 콘텐츠 기반 큐레이션<br/>
+    권리·수정·삭제 신속 문의(24시간 이내 처리): <a href="mailto:wonyul01@gmail.com">wonyul01@gmail.com</a><br/>
+    © 2026 전문가픽 (@expertpick_kr)
+  </div>
+</div>
+
+<script>
+let ITEMS = [];
+async function init() {
+  const res = await fetch('products.json?v=' + Date.now());
+  ITEMS = await res.json();
+  render();
+}
+function render() {
+  const q = (document.getElementById('q').value || '').trim().toLowerCase();
+  const box = document.getElementById('list');
+  const filtered = ITEMS.filter(it => {
+    if (!q) return true;
+    return String(it.num) === q || (it.num + '번').includes(q) ||
+      it.name.toLowerCase().includes(q) || it.desc.toLowerCase().includes(q) || it.badge.toLowerCase().includes(q);
+  });
+  box.innerHTML = filtered.map(it => `
+    <a class="card" href="${it.url}" target="_blank" rel="noopener">
+      <div class="card-top">
+        <span class="num">${it.num}번</span>
+        <span class="badge">${it.badge}</span>
+        <span class="price">${it.price_tag}</span>
+      </div>
+      <div class="pname">${it.name}</div>
+      <div class="pdesc">${it.desc}</div>
+      <div class="cta">🛒 [${it.num}번] 최저가 · 상세정보 바로가기 →</div>
+    </a>
+  `).join('');
+}
+init();
+</script>
+</body>
+</html>
